@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use TRACE, please cite the accompanying article."
+title: "TRACE: a temporally aware, report-grounded and lead-configuration-elastic ECG foundation model trained on open data"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/zw0597/TRACE-ECG"
+authors:
+  - {family-names: Zeng, given-names: Wei, affiliation: "Longyan University"}
+  - {family-names: Xu, given-names: Lianjie, affiliation: "Longyan University"}
+  - {family-names: Wang, given-names: Qinghui, affiliation: "Longyan University"}
+  - {family-names: Chen, given-names: Yang, affiliation: "Longyan University"}
+  - {family-names: Lan, given-names: Jinkai, affiliation: "Longyan University"}
+  - {family-names: Du, given-names: Shaoyi, affiliation: "Xi'an Jiaotong University"}
+  - {family-names: Tian, given-names: Zhiqiang, affiliation: "Xi'an Jiaotong University"}

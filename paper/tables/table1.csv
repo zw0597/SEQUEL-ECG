@@ -1,0 +1,9 @@
+dataset,country,role,ecgs,patients,age,female,af,labels
+MIMIC-IV-ECG (train),USA,pretraining,640757,129081,NA,NA,10.2,machine statements (46 concepts)
+MIMIC-IV-ECG (val),USA,validation,39208,8068,NA,NA,9.4,machine statements (46 concepts)
+MIMIC-IV-ECG (test),USA,internal evaluation,120070,24203,NA,NA,9.9,machine statements (46 concepts)
+PTB-XL,Germany,"external: diagnosis, serial",21799,18869,61 (50–72),47.9,6.9,71 SCP statements (cardiologist)
+cpsc2018,China,external: diagnosis,6877,NA,64 (49–75),46.2,17.8,SNOMED-CT diagnoses
+georgia,USA,external: diagnosis,10344,NA,62 (51–72),46.3,5.5,SNOMED-CT diagnoses
+ecgarr,China,external: diagnosis (Chapman–Ningbo),45150,NA,62 (48–72),43.6,3.9,SNOMED-CT diagnoses
+CinC 2017 (AliveCor),USA,external: real single-lead,8528,NA,NA,NA,8.9,N / AF / other / noisy (expert)
