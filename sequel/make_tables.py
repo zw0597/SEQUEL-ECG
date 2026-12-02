@@ -104,7 +104,7 @@ for m in M:
         key = 'measridge' if m == 'TRACE' else 'meas'
         rows.append({'Model': m, 'Leads': cfg, **{n.upper(): f3(g(d, f'{key}|{cfg}|{n}', 'mae')) for n in ['pr', 'qrs', 'qt', 'qtc']},
                      **({f'{n.upper()} (pretrained head)': f3(g(d, f'meas|{cfg}|{n}', 'mae')) for n in ['qtc']} if m == 'TRACE' else {})})
-save(pd.DataFrame(rows), 'tableS_intervals')
+save(pd.DataFrame(rows).rename(columns={'QTC': 'QTc', 'QTC (pretrained head)': 'QTc (pretrained head)'}).fillna('–').replace('nan', '–'), 'tableS_intervals')
 # ablations
 rows = []
 for n in ['full', 'no_serial', 'no_trait', 'hard_clip', 'no_distill']:
