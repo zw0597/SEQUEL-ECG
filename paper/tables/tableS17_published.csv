@@ -1,0 +1,11 @@
+Method,Source,Super 1%,Sub 1%,Form 1%,Rhythm 1%,CPSC 1%,CSN 1%,Mean 1%,Super 100%,Sub 100%,Form 100%,Rhythm 100%,CPSC 100%,CSN 100%,Mean 100%
+MERL ResNet18 (ICML 2024),self-reported,82.4,64.9,58.3,53.3,70.3,66.6,66.0,88.7,84.7,79.7,88.3,90.6,88.0,86.6
+MELP (ICML 2025),self-reported,85.8,79.2,63.4,88.8,88.5,78.2,80.7,87.9,87.5,83.3,96.9,94.3,90.2,90.0
+D-BETA/C-MELT (ICML 2025),self-reported,83.2,77.7,70.1,86.6,85.5,80.0,80.5,90.1,85.2,84.0,96.7,94.9,90.7,90.3
+K-MERL (EMNLP Findings 2025),self-reported,84.2,68.2,60.1,63.7,71.9,69.5,69.6,89.8,88.0,81.5,91.0,91.3,93.7,89.2
+FOCAL (EMNLP 2026),self-reported,85.5,78.2,71.8,89.5,89.3,81.9,82.7,91.5,90.4,85.4,98.0,96.5,92.3,92.3
+KED (re-evaluated by Berger et al. 2026),"independent, logistic probe",86.1,78.3,65.6,81.0,85.5,69.5,77.7,90.9,92.0,85.1,95.9,95.2,91.0,91.7
+MERL (re-evaluated by Berger et al.),"independent, logistic probe",82.3,75.7,62.0,74.6,83.5,66.3,74.1,90.1,90.5,85.3,90.3,92.7,86.2,89.2
+D-BETA (re-evaluated by Berger et al.),"independent, logistic probe",86.7,79.1,65.7,83.4,92.6,72.6,80.0,89.3,89.9,84.5,96.8,95.8,94.7,91.8
+"SEQUEL, state and trait embedding (this study)","this study, logistic probe",86.2,83.1,70.1,82.5,84.1,81.6,81.3,90.7,91.7,82.4,91.1,93.5,93.1,90.4
+"SEQUEL, with lead-wise token features (this study)","this study, logistic probe",86.4,84.1,69.4,82.7,83.2,81.9,81.3,91.3,92.7,84.4,90.8,94.2,93.1,91.1

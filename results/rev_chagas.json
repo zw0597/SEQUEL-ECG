@@ -1,0 +1,176 @@
+{
+ "chagas_cv|TRACE": {
+  "auc": 0.8209268706510342,
+  "lo": 0.8138862567093683,
+  "hi": 0.8269193416708556,
+  "n": 63497,
+  "pos": 3497
+ },
+ "chagas_cv_npos10|TRACE": 0.6505624606805833,
+ "chagas_cv_npos50|TRACE": 0.7309407006005147,
+ "chagas_cv_npos100|TRACE": 0.7566412281955963,
+ "chagas_cv_npos500|TRACE": 0.8038382751882566,
+ "chagas_samitrop|TRACE": {
+  "auc": 0.7060703359429994,
+  "lo": 0.6902898379157023,
+  "hi": 0.7187815983226287,
+  "n": 13610,
+  "pos": 1631
+ },
+ "samitrop_mortality|agesex|TRACE": {
+  "cindex": 0.6815049252781002,
+  "lo": 0.6294250961000964,
+  "hi": 0.7329052538372328,
+  "n": 1631,
+  "deaths": 104
+ },
+ "samitrop_mortality|ecg|TRACE": {
+  "cindex": 0.7896425583979425,
+  "lo": 0.7460269862915174,
+  "hi": 0.8285074976353732,
+  "n": 1631,
+  "deaths": 104
+ },
+ "samitrop_mortality|ecg+agesex|TRACE": {
+  "cindex": 0.8081700937613144,
+  "lo": 0.76744285925936,
+  "hi": 0.8440704508487488,
+  "n": 1631,
+  "deaths": 104
+ },
+ "chagas_cv|ECGFounder": {
+  "auc": 0.8189036698122201,
+  "lo": 0.8124638015907815,
+  "hi": 0.8254361450276645,
+  "n": 63497,
+  "pos": 3497
+ },
+ "chagas_cv_npos10|ECGFounder": 0.5254925178724621,
+ "chagas_cv_npos50|ECGFounder": 0.6234217934419979,
+ "chagas_cv_npos100|ECGFounder": 0.6531581565151081,
+ "chagas_cv_npos500|ECGFounder": 0.7262944809837004,
+ "chagas_samitrop|ECGFounder": {
+  "auc": 0.6536262442515768,
+  "lo": 0.6376522334579664,
+  "hi": 0.6668788046796409,
+  "n": 13610,
+  "pos": 1631
+ },
+ "samitrop_mortality|agesex|ECGFounder": {
+  "cindex": 0.6815049252781002,
+  "lo": 0.6257598091144669,
+  "hi": 0.7300056012022907,
+  "n": 1631,
+  "deaths": 104
+ },
+ "samitrop_mortality|ecg|ECGFounder": {
+  "cindex": 0.8002734184800929,
+  "lo": 0.7579578157340677,
+  "hi": 0.8319047592427911,
+  "n": 1631,
+  "deaths": 104
+ },
+ "samitrop_mortality|ecg+agesex|ECGFounder": {
+  "cindex": 0.8149368890220607,
+  "lo": 0.7822452917465192,
+  "hi": 0.84752809478153,
+  "n": 1631,
+  "deaths": 104
+ },
+ "chagas_cv|MERL": {
+  "auc": 0.8189128824706892,
+  "lo": 0.8125598163901502,
+  "hi": 0.8252747753903897,
+  "n": 63497,
+  "pos": 3497
+ },
+ "chagas_cv_npos10|MERL": 0.5984110847393004,
+ "chagas_cv_npos50|MERL": 0.6639861285864075,
+ "chagas_cv_npos100|MERL": 0.6880234048231818,
+ "chagas_cv_npos500|MERL": 0.7675685725860261,
+ "chagas_samitrop|MERL": {
+  "auc": 0.7055724280212629,
+  "lo": 0.6903925810103699,
+  "hi": 0.7190493925070247,
+  "n": 13610,
+  "pos": 1631
+ },
+ "samitrop_mortality|agesex|MERL": {
+  "cindex": 0.6815049252781002,
+  "lo": 0.6323263017789348,
+  "hi": 0.7330717106563981,
+  "n": 1631,
+  "deaths": 104
+ },
+ "samitrop_mortality|ecg|MERL": {
+  "cindex": 0.7511142739428442,
+  "lo": 0.7041431985613187,
+  "hi": 0.7952866001382846,
+  "n": 1631,
+  "deaths": 104
+ },
+ "samitrop_mortality|ecg+agesex|MERL": {
+  "cindex": 0.77951109279998,
+  "lo": 0.7377490027481686,
+  "hi": 0.8177011759692333,
+  "n": 1631,
+  "deaths": 104
+ },
+ "chagas_cv|HuBERT-ECG": {
+  "auc": 0.8081059098274711,
+  "lo": 0.8015571525777281,
+  "hi": 0.8147008497864437,
+  "n": 63497,
+  "pos": 3497
+ },
+ "chagas_cv_npos10|HuBERT-ECG": 0.6237302416356877,
+ "chagas_cv_npos50|HuBERT-ECG": 0.6941035630540464,
+ "chagas_cv_npos100|HuBERT-ECG": 0.703565596225336,
+ "chagas_cv_npos500|HuBERT-ECG": 0.7539109574873701,
+ "chagas_samitrop|HuBERT-ECG": {
+  "auc": 0.6302081677884183,
+  "lo": 0.6152700571963369,
+  "hi": 0.6443330258259716,
+  "n": 13610,
+  "pos": 1631
+ },
+ "samitrop_mortality|agesex|HuBERT-ECG": {
+  "cindex": 0.6815049252781002,
+  "lo": 0.6216985231649893,
+  "hi": 0.7308947202318841,
+  "n": 1631,
+  "deaths": 104
+ },
+ "samitrop_mortality|ecg|HuBERT-ECG": {
+  "cindex": 0.7293344320011985,
+  "lo": 0.683130723731999,
+  "hi": 0.7805406997382174,
+  "n": 1631,
+  "deaths": 104
+ },
+ "samitrop_mortality|ecg+agesex|HuBERT-ECG": {
+  "cindex": 0.7695356879783263,
+  "lo": 0.7277007397513039,
+  "hi": 0.8080994828915532,
+  "n": 1631,
+  "deaths": 104
+ },
+ "chagas_cv_delta|TRACE-ECGFounder": {
+  "delta": 0.002023200838814132,
+  "lo": -0.004094837583243316,
+  "hi": 0.007902833726641767,
+  "p": 0.551
+ },
+ "chagas_cv_delta|TRACE-MERL": {
+  "delta": 0.002013988180345039,
+  "lo": -0.00304852881006368,
+  "hi": 0.006882562415350264,
+  "p": 0.466
+ },
+ "chagas_cv_delta|TRACE-HuBERT-ECG": {
+  "delta": 0.012820960823563099,
+  "lo": 0.007444414229723728,
+  "hi": 0.018126772573578632,
+  "p": 0.0005
+ }
+}

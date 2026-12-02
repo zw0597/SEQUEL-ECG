@@ -1,14 +1,14 @@
-"""Minimal TRACE usage: embed ECGs with any lead subset, zero-shot scoring and serial-change scoring.
+"""Minimal SEQUEL usage: embed ECGs with any lead subset, zero-shot scoring and serial-change scoring.
 Input: float array (N, 12, 1000) in mV, 100 Hz, 10 s, lead order I II III aVR aVL aVF V1-V6
-(use trace/ecgprep.standardize(x, fs, lead_names) to convert raw recordings)."""
+(use sequel/ecgprep.standardize(x, fs, lead_names) to convert raw recordings)."""
 import sys, json, numpy as np, torch
-sys.path.insert(0, 'trace')
-from trace_model import Trace
+sys.path.insert(0, 'sequel')
+from trace_model import Sequel
 
 dev = 'cuda' if torch.cuda.is_available() else ('mps' if torch.backends.mps.is_available() else 'cpu')
-a = json.load(open('weights/trace_v1_args.json'))
-sd = torch.load('weights/trace_v1.pt', map_location='cpu')['model']
-model = Trace(d=a['d'], depth=a['depth'], K=sd['change.new.weight'].shape[0], nmeas=sd['meas.2.weight'].shape[0],
+a = json.load(open('weights/sequel_v1_args.json'))
+sd = torch.load('weights/sequel_v1.pt', map_location='cpu')['model']
+model = Sequel(d=a['d'], depth=a['depth'], K=sd['change.new.weight'].shape[0], nmeas=sd['meas.2.weight'].shape[0],
               dtext=sd['txt_proj.0.weight'].shape[1])
 model.load_state_dict(sd); model = model.to(dev).eval()
 CONCEPTS = json.load(open('derived/vocab.json'))['concepts']

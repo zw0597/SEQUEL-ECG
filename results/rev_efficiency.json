@@ -1,0 +1,23 @@
+{
+ "TRACE": {
+  "params_M": 6.817586,
+  "ms": 17.498792003607377,
+  "ms_lead_I": 4.863979498622939,
+  "input": "any lead subset, 100 Hz, 10 s"
+ },
+ "ECGFounder": {
+  "params_M": 30.819014,
+  "ms": 61.403875501127914,
+  "input": "12 leads, 500 Hz, 10 s"
+ },
+ "MERL": {
+  "params_M": 3.853962,
+  "ms": 21.805312993819825,
+  "input": "12 leads, 500 Hz, 10 s"
+ },
+ "HuBERT-ECG": {
+  "params_M": 93.123712,
+  "ms": 284.272165998118,
+  "input": "12 leads, 100 Hz, 2 x 5 s"
+ }
+}

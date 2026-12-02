@@ -1,0 +1,5 @@
+Outcome definition,n,Events,SEQUEL (all labels),ECGFounder (all labels),MERL (all labels),HuBERT-ECG (all labels),SEQUEL (10 positives),ECGFounder (10 positives),MERL (10 positives),HuBERT-ECG (10 positives)
+6-month horizon,11857,1107,0.804,0.720,0.784,0.737,0.652,0.574,0.573,0.542
+2-year horizon,9174,1607,0.802,0.753,0.798,0.735,0.634,0.576,0.585,0.536
+30-day washout,9981,540,0.757,0.626,0.699,0.650,0.626,0.564,0.555,0.539
+≥2 follow-up ECGs,9328,1251,0.788,0.704,0.771,0.725,0.619,0.546,0.553,0.526

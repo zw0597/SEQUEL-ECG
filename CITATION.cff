@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use TRACE, please cite the accompanying article."
-title: "TRACE: a temporally aware, report-grounded and lead-configuration-elastic ECG foundation model trained on open data"
-version: 1.0.0
-date-released: 2026-12-01
+message: "If you use SEQUEL, please cite the accompanying article."
+title: "SEQUEL: an open-data foundation model for serial electrocardiogram comparison across clinical and wearable leads"
+version: 1.1.0
+date-released: 2026-12-02
 license: MIT
-repository-code: "https://github.com/zw0597/TRACE-ECG"
+repository-code: "https://github.com/zw0597/SEQUEL-ECG"
 authors:
   - {family-names: Zeng, given-names: Wei, affiliation: "Longyan University"}
   - {family-names: Xu, given-names: Lianjie, affiliation: "Longyan University"}
